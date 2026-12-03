@@ -2,20 +2,20 @@
 -r requirements.txt
 
 # Testing
-pytest==9.1.1
+pytest==9.2.0
 pytest-cov==7.1.0
-pytest-asyncio==1.4.0
+pytest-asyncio==1.4.1
 
 # Code quality
 black==26.10.1
-ruff==0.17.0
-mypy==2.4.0
+ruff==0.17.6
+mypy==2.4.1
 pre-commit==4.7.0
 
 # Documentation
 mkdocs==1.6.1
-mkdocs-material==9.7.7
+mkdocs-material==9.8.0
 
 # Type stubs
-types-PyYAML==6.0.12.20260906
-types-requests==2.33.0.20261006
+types-PyYAML==6.0.12.20261030
+types-requests==2.33.0.20261030
