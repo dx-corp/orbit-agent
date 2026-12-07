@@ -107,7 +107,7 @@ tomli==2.4.1
 tqdm==4.67.3
 twilio==9.13.0
 typer==0.29.3
-types-pyyaml==6.0.12.20261030
+types-pyyaml==6.0.12.20261122
 types-requests==2.33.0.20261030
 typing-extensions==4.16.0
 typing-inspection==0.4.4
