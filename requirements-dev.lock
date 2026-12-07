@@ -35,7 +35,7 @@ frozenlist==1.8.0
 fsspec==2026.4.0
 gepa==0.1.4
 ghp-import==2.1.0
-gunicorn==26.2.0
+gunicorn==27.0.1
 h11==0.16.0
 hf-xet==1.5.0
 httpcore==1.0.9
