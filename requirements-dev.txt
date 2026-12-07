@@ -17,5 +17,5 @@ mkdocs==1.6.1
 mkdocs-material==9.8.0
 
 # Type stubs
-types-PyYAML==6.0.12.20261030
+types-PyYAML==6.0.12.20261122
 types-requests==2.33.0.20261030
